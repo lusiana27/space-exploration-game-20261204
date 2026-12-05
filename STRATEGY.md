@@ -8,8 +8,11 @@ worlds, mine, scan and return before Sol 12 ends.
 **Orbital slingshot + fuel budgeting.** The ship has real inertia and the
 star and planets pull it. Thrust burns finite fuel; a planet fly-by bends
 the trajectory for free, and a dotted 4-second prediction line shows the
-bend before you commit. The route IS the decision: which worlds, in which
-order, with how much fuel left to get home.
+bend before you commit. Eight green fuel cells drift in the Reach — fly
+through one for +12 FUEL, free — so the route IS the decision twice over:
+which worlds, in which order, threading which cells, with how much fuel
+left to get home. The target panel prices every approach (Δv to stop, burn
+time, fuel to stop) before you commit to it.
 
 ## Why it wins the judge's criteria
 1. **Complete game, visible in one frame:** the whole system map (star,

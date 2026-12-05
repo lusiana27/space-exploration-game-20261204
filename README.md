@@ -7,12 +7,16 @@
 A space exploration game: fly the survey skiff **Kestrel** through the
 **Kestrel Reach** — 7 worlds around the star Aurelia. Thrust costs fuel;
 gravity is free. Slingshot around planets, scan worlds, mine ice, find
-anomalies, and get home before Sol 12 ends.
+anomalies, and get home before Sol 12 ends. Green fuel cells drift between
+the worlds — fly through one for +12 FUEL, free — and the target panel
+shows what it costs to kill your speed (Δv, burn time, fuel to stop), so
+every fast approach is a decision you can price before you commit.
 
 ## How to play
 
 - **WASD / arrows** — thrust (burns fuel)
 - **SPACE** — brake
+- **◇ fuel cells** — fly through a green diamond for +12 FUEL, free (8 in the Reach)
 - **E** — scan a nearby world (costs 0.2 Sol, always answers)
 - **F** — dock when slow and close (harvests, refuels at the Ark)
 - **TAB / click** — pick a target world
